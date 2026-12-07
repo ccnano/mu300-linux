@@ -151,6 +151,15 @@ msgstr "OK"
 msgid "Cancel"
 msgstr "Abbrechen"
 
+msgid "Hotspot country"
+msgstr "Hotspot-Land"
+
+msgid "The country sets which channels and widths the hotspot may use. Its channel goes back to automatic; a country with no 5 GHz channel outside DFS moves it to 2.4 GHz. Devices on the hotspot are disconnected for a moment."
+msgstr "Das Land legt fest, welche Kanäle und Bandbreiten der Hotspot nutzen darf. Sein Kanal wird wieder automatisch; ein Land ohne 5-GHz-Kanal außerhalb von DFS schaltet ihn auf 2,4 GHz. Geräte am Hotspot werden kurz getrennt."
+
+msgid "Apply"
+msgstr "Anwenden"
+
 msgid "%d s"
 msgstr "%d s"
 
@@ -649,11 +658,26 @@ msgstr "Dauerhaft"
 msgid "Enable selected protocol"
 msgstr "Ausgewähltes Protokoll aktivieren"
 
+msgid "Name on a Linux computer"
+msgstr "Name auf einem Linux-Rechner"
+
+msgid "usb0 (the default)"
+msgstr "usb0 (Standard)"
+
+msgid "eth0, as with Android"
+msgstr "eth0, wie bei Android"
+
 msgid "Save; apply after reboot"
 msgstr "Speichern; nach Neustart anwenden"
 
 msgid "NCM is the default. Windows does not natively support ECM; RNDIS changes enumeration. With Enable selected protocol off, only your choice is saved. Next reboot only applies once, then returns to NCM."
 msgstr "NCM ist der Standard. Windows unterstützt ECM nicht nativ; RNDIS ändert die Enumeration. Ist „Ausgewähltes Protokoll aktivieren“ aus, wird nur die Auswahl gespeichert. „Nur beim nächsten Neustart“ gilt einmal und kehrt dann zu NCM zurück."
+
+msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
+msgstr "NCM + RNDIS: ein Kabel für altes und neues Windows, macOS und Linux. Neuere Windows-Versionen und Linux zeigen zwei Netzwerkadapter. Ein Kernel ohne RNDIS richtet nur NCM ein."
+
+msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
+msgstr "eth0: Der Rechner erhält eine Adresse aus dem Bereich des Herstellers, wie Android sie vergibt, und Linux nennt die Verbindung eth0 statt usb0. Windows und macOS sind nicht betroffen."
 
 msgid "USB adapters"
 msgstr "USB-Adapter"
@@ -675,9 +699,6 @@ msgstr "Standard-Warteschlange"
 
 msgid "TCP congestion control"
 msgstr "TCP-Überlastkontrolle"
-
-msgid "Apply"
-msgstr "Anwenden"
 
 msgid "Mainly affects new TCP connections made by this device. Forwarded hotspot and USB client connections do not automatically use BBR."
 msgstr "Betrifft vor allem neue TCP-Verbindungen dieses Geräts. Weitergeleitete Verbindungen von Hotspot- und USB-Clients nutzen nicht automatisch BBR."
@@ -1057,17 +1078,32 @@ msgstr "Beschreibbar"
 msgid "This boot image cannot change the boot"
 msgstr "Dieses Boot-Image kann den Start nicht ändern"
 
+msgid "Remaining this year"
+msgstr "Verbleibend in diesem Jahr"
+
+msgid "Remaining this cycle"
+msgstr "Verbleibend in diesem Zeitraum"
+
 msgid "%s of %s"
 msgstr "%s von %s"
+
+msgid "The yearly cap is reached"
+msgstr "Das jährliche Limit ist erreicht"
 
 msgid "The monthly cap is reached"
 msgstr "Das monatliche Limit ist erreicht"
 
+msgid "%d%% of the yearly cap is used"
+msgstr "%d%% des jährlichen Limits verbraucht"
+
 msgid "%d%% of the monthly cap is used"
 msgstr "%d%% des monatlichen Limits verbraucht"
 
-msgid "This billing cycle"
-msgstr "Dieser Abrechnungszeitraum"
+msgid "Used this year"
+msgstr "In diesem Jahr verbraucht"
+
+msgid "Used this cycle"
+msgstr "In diesem Zeitraum verbraucht"
 
 msgid "Link & traffic"
 msgstr "Verbindung & Datenverkehr"
@@ -1084,8 +1120,8 @@ msgstr "Insgesamt empfangen"
 msgid "Total sent"
 msgstr "Insgesamt gesendet"
 
-msgid "Used today"
-msgstr "Heute verbraucht"
+msgid "Today"
+msgstr "Heute"
 
 msgid "SIM source"
 msgstr "SIM-Quelle"
@@ -1345,6 +1381,9 @@ msgstr "in Verwendung"
 msgid "Uptime %s"
 msgstr "Laufzeit %s"
 
+msgid "No SIM card"
+msgstr "Keine SIM-Karte"
+
 msgid "Radio off"
 msgstr "Funk aus"
 
@@ -1398,6 +1437,12 @@ msgstr "Erlaubt"
 
 msgid "Off"
 msgstr "Aus"
+
+msgid "Roaming now"
+msgstr "Derzeit Roaming"
+
+msgid "Home network"
+msgstr "Heimnetz"
 
 msgid "LTE anchor"
 msgstr "LTE-Anker"
@@ -1788,6 +1833,30 @@ msgstr "Dies entfernt die DNS-Weiterleitung eines Pakets, das nicht mehr install
 
 msgid "Repair DNS"
 msgstr "DNS reparieren"
+
+msgid "Unsigned packages"
+msgstr "Unsignierte Pakete"
+
+msgid "OpenWrt installs only packages signed by a key the device trusts. Allowing unsigned packages lets System > Software install a package file you upload, or one from a feed without a signature; only do this for packages from a source you trust."
+msgstr "OpenWrt installiert nur Pakete, die mit einem vertrauenswürdigen Schlüssel signiert sind. Erlaubst du unsignierte Pakete, kann System > Software eine hochgeladene Paketdatei oder ein Paket aus einer Quelle ohne Signatur installieren; tu das nur für Pakete aus einer Quelle, der du vertraust."
+
+msgid "Unsigned packages are allowed"
+msgstr "Unsignierte Pakete sind erlaubt"
+
+msgid "Only signed packages (default)"
+msgstr "Nur signierte Pakete (Standard)"
+
+msgid "Allow signed packages only"
+msgstr "Nur signierte Pakete erlauben"
+
+msgid "Allow unsigned packages"
+msgstr "Unsignierte Pakete erlauben"
+
+msgid "Allow unsigned packages?"
+msgstr "Unsignierte Pakete erlauben?"
+
+msgid "A package without a valid signature can contain anything, and it runs as root. Allow it only while you install a package you trust, and switch it off again afterwards."
+msgstr "Ein Paket ohne gültige Signatur kann alles enthalten und läuft als root. Erlaube es nur, während du ein vertrauenswürdiges Paket installierst, und schalte es danach wieder aus."
 
 msgid "Packages installed on the device are not part of a release image. An update writes them down, and the new system installs them again at its first boot, once it is online. Until a package is back its settings are set aside."
 msgstr "Auf dem Gerät installierte Pakete gehören nicht zum Release-Image. Ein Update notiert sie, und das neue System installiert sie beim ersten Start wieder, sobald es online ist. Bis ein Paket zurück ist, werden seine Einstellungen beiseitegelegt."
@@ -2390,8 +2459,17 @@ msgstr "Diese Seite wurde über HTTPS geöffnet, das Terminal läuft im LAN übe
 msgid "The data usage could not be read"
 msgstr "Der Datenverbrauch konnte nicht gelesen werden"
 
-msgid "Today"
-msgstr "Heute"
+msgid "Year"
+msgstr "Jahr"
+
+msgid "Month"
+msgstr "Monat"
+
+msgid "Used"
+msgstr "Verbraucht"
+
+msgid "Days left this year"
+msgstr "Verbleibende Tage in diesem Jahr"
 
 msgid "Days left in this cycle"
 msgstr "Verbleibende Tage in diesem Zeitraum"
@@ -2411,11 +2489,17 @@ msgstr "Monatliches Limit"
 msgid "%s, warning at %d%%"
 msgstr "%s, Warnung bei %d%%"
 
+msgid "Yearly cap"
+msgstr "Jährliches Limit"
+
 msgid "Daily quota"
 msgstr "Tageskontingent"
 
 msgid "The monthly cap is reached: mobile data was turned off. It comes back on when the next cycle starts."
 msgstr "Das monatliche Limit ist erreicht: Mobile Daten wurden ausgeschaltet. Sie gehen zu Beginn des nächsten Zeitraums wieder an."
+
+msgid "The yearly cap is reached: mobile data was turned off. It comes back on when the next year starts."
+msgstr "Das jährliche Limit ist erreicht: Mobile Daten wurden ausgeschaltet. Sie gehen zu Beginn des nächsten Jahres wieder an."
 
 msgid "The daily quota is reached: mobile data was turned off. It comes back on at midnight."
 msgstr "Das Tageskontingent ist erreicht: Mobile Daten wurden ausgeschaltet. Sie gehen um Mitternacht wieder an."
@@ -2483,6 +2567,15 @@ msgstr "Mobile Daten beim Tageskontingent ausschalten"
 msgid "When today reaches the daily quota, mobile data is turned off until midnight, the quota is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
 msgstr "Erreicht der heutige Verbrauch das Tageskontingent, werden mobile Daten bis Mitternacht ausgeschaltet, bis das Kontingent erhöht oder dies wieder ausgeschaltet wird. Wer mobile Daten von Hand wieder einschaltet, behält sie bis zum nächsten Neustart."
 
+msgid "What the operator shows as left is used: the count is corrected to the cap minus it."
+msgstr "Was der Betreiber als verbleibend anzeigt, gilt als verbraucht: der Zählerstand wird auf das Limit minus diesen Wert korrigiert."
+
+msgid "Turn mobile data off at the yearly cap"
+msgstr "Mobile Daten beim jährlichen Limit ausschalten"
+
+msgid "When this year reaches the yearly cap, mobile data is turned off: no internet through the operator until the next year starts, the yearly cap is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
+msgstr "Erreicht dieses Jahr das jährliche Limit, werden mobile Daten ausgeschaltet: kein Internet über den Betreiber, bis das nächste Jahr beginnt, das jährliche Limit erhöht oder dies wieder ausgeschaltet wird. Werden mobile Daten von Hand wieder eingeschaltet, bleiben sie bis zum nächsten Neustart an."
+
 msgid "Both ways"
 msgstr "Beide Richtungen"
 
@@ -2501,9 +2594,6 @@ msgstr "Zählerstand löschen"
 msgid "Every day and billing cycle counted so far is forgotten. Counting goes on from now."
 msgstr "Alle bisher gezählten Tage und Abrechnungszeiträume werden vergessen. Ab jetzt wird weitergezählt."
 
-msgid "Billing cycle and cap"
-msgstr "Abrechnungszeitraum und Limit"
-
 msgid "A billing cycle starts on day"
 msgstr "Ein Abrechnungszeitraum beginnt am Tag"
 
@@ -2513,11 +2603,20 @@ msgstr "31: am letzten Tag jedes Monats"
 msgid "Monthly cap (GB, 0: none)"
 msgstr "Monatliches Limit (GB, 0: keines)"
 
-msgid "Warning at this percentage of the cap"
-msgstr "Warnung bei diesem Prozentsatz des Limits"
+msgid "Warning at this percentage of the cap and the yearly cap"
+msgstr "Warnung bei diesem Prozentsatz des Limits und des jährlichen Limits"
 
 msgid "Daily quota (GB, 0: none)"
 msgstr "Tageskontingent (GB, 0: keines)"
+
+msgid "Yearly cap (GB, 0: none)"
+msgstr "Jährliches Limit (GB, 0: keines)"
+
+msgid "A billing year starts on (MM-DD)"
+msgstr "Ein Abrechnungsjahr beginnt am (MM-DD)"
+
+msgid "For example 01-01; 02-29 is 02-28 in a common year."
+msgstr "Zum Beispiel 01-01; der 02-29 ist im Gemeinjahr der 02-28."
 
 msgid "The cap and the daily quota count"
 msgstr "Was Limit und Tageskontingent zählen"
@@ -2530,6 +2629,18 @@ msgstr "Bisher in diesem Zeitraum verbraucht (GB)"
 
 msgid "What the operator shows for this cycle (for example when counting started in the middle of it); the count is corrected to it."
 msgstr "Was der Betreiber für diesen Zeitraum anzeigt (zum Beispiel wenn die Zählung mitten darin begann); der Zählerstand wird darauf korrigiert."
+
+msgid "Used so far this year (GB)"
+msgstr "Bisher in diesem Jahr verbraucht (GB)"
+
+msgid "Left in this cycle as the operator shows it (GB)"
+msgstr "Verbleibend in diesem Zeitraum, wie der Betreiber es anzeigt (GB)"
+
+msgid "Left this year as the operator shows it (GB)"
+msgstr "Verbleibend in diesem Jahr, wie der Betreiber es anzeigt (GB)"
+
+msgid "Billing cycle and cap"
+msgstr "Abrechnungszeitraum und Limit"
 
 msgid "Current setting"
 msgstr "Aktuelle Einstellung"
@@ -3540,6 +3651,9 @@ msgstr "Dashboard-Informationen fehlgeschlagen"
 msgid "The modem is restarting (network locks or a SIM switch): no live signal right now"
 msgstr "The modem is restarting (network locks or a SIM switch): no live signal right now"
 
+msgid "The modem channels are busy with other readings; the live signal follows shortly"
+msgstr "Die Modemkanäle sind mit anderen Abfragen belegt; das Live-Signal folgt in Kürze"
+
 msgid "Live signal read failed"
 msgstr "Lesen des Live-Signals fehlgeschlagen"
 
@@ -3666,6 +3780,9 @@ msgstr "Ungültiger USB-Netzwerkmodus"
 
 msgid "Invalid USB network scope"
 msgstr "Ungültiger Geltungsbereich für USB-Netzwerk"
+
+msgid "Invalid USB network name"
+msgstr "Ungültiger USB-Netzwerkname"
 
 msgid "Unknown USB setting"
 msgstr "Unbekannte USB-Einstellung"
@@ -3976,6 +4093,9 @@ msgstr "Das Funkteil ist seiner Einstellung nicht gefolgt"
 
 msgid "The data roaming setting could not be saved"
 msgstr "Die Datenroaming-Einstellung konnte nicht gespeichert werden"
+
+msgid "The hotspot country could not be set"
+msgstr "Das Hotspot-Land konnte nicht gesetzt werden"
 
 msgid "The hotspot setting is saved, but the wireless reload failed"
 msgstr "Die Hotspot-Einstellung ist gespeichert, aber das Neuladen des WLANs ist fehlgeschlagen"
@@ -4333,33 +4453,3 @@ msgstr "Diese Datei ist älter als die installierte Version: Das erfordert eine 
 
 msgid "The release source was not changed"
 msgstr "Die Release-Quelle wurde nicht geändert"
-
-msgid "No SIM card"
-msgstr "Keine SIM-Karte"
-
-msgid "Roaming now"
-msgstr "Derzeit Roaming"
-
-msgid "Home network"
-msgstr "Heimnetz"
-
-msgid "The modem channels are busy with other readings; the live signal follows shortly"
-msgstr "Die Modemkanäle sind mit anderen Abfragen belegt; das Live-Signal folgt in Kürze"
-
-msgid "Name on a Linux computer"
-msgstr "Name auf einem Linux-Rechner"
-
-msgid "usb0 (the default)"
-msgstr "usb0 (Standard)"
-
-msgid "eth0, as with Android"
-msgstr "eth0, wie bei Android"
-
-msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
-msgstr "NCM + RNDIS: ein Kabel für altes und neues Windows, macOS und Linux. Neuere Windows-Versionen und Linux zeigen zwei Netzwerkadapter. Ein Kernel ohne RNDIS richtet nur NCM ein."
-
-msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
-msgstr "eth0: Der Rechner erhält eine Adresse aus dem Bereich des Herstellers, wie Android sie vergibt, und Linux nennt die Verbindung eth0 statt usb0. Windows und macOS sind nicht betroffen."
-
-msgid "Invalid USB network name"
-msgstr "Ungültiger USB-Netzwerkname"

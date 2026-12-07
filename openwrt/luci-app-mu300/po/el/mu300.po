@@ -151,6 +151,15 @@ msgstr "OK"
 msgid "Cancel"
 msgstr "Ακύρωση"
 
+msgid "Hotspot country"
+msgstr "Χώρα σημείου πρόσβασης"
+
+msgid "The country sets which channels and widths the hotspot may use. Its channel goes back to automatic; a country with no 5 GHz channel outside DFS moves it to 2.4 GHz. Devices on the hotspot are disconnected for a moment."
+msgstr "Η χώρα ορίζει ποια κανάλια και εύρη μπορεί να χρησιμοποιεί το σημείο πρόσβασης. Το κανάλι του επιστρέφει σε αυτόματο· μια χώρα χωρίς κανάλι 5 GHz εκτός DFS το μεταφέρει στα 2,4 GHz. Οι συσκευές στο σημείο πρόσβασης αποσυνδέονται για λίγο."
+
+msgid "Apply"
+msgstr "Εφαρμογή"
+
 msgid "%d s"
 msgstr "%d δευτ."
 
@@ -649,11 +658,26 @@ msgstr "Μόνιμα"
 msgid "Enable selected protocol"
 msgstr "Ενεργοποίηση επιλεγμένου πρωτοκόλλου"
 
+msgid "Name on a Linux computer"
+msgstr "Όνομα σε υπολογιστή Linux"
+
+msgid "usb0 (the default)"
+msgstr "usb0 (προεπιλογή)"
+
+msgid "eth0, as with Android"
+msgstr "eth0, όπως στο Android"
+
 msgid "Save; apply after reboot"
 msgstr "Αποθήκευση· εφαρμογή μετά την επανεκκίνηση"
 
 msgid "NCM is the default. Windows does not natively support ECM; RNDIS changes enumeration. With Enable selected protocol off, only your choice is saved. Next reboot only applies once, then returns to NCM."
 msgstr "Το NCM είναι η προεπιλογή. Τα Windows δεν υποστηρίζουν εγγενώς το ECM· το RNDIS αλλάζει την απαρίθμηση. Με απενεργοποιημένη την Ενεργοποίηση επιλεγμένου πρωτοκόλλου, αποθηκεύεται μόνο η επιλογή σας. Η επιλογή Μόνο στην επόμενη επανεκκίνηση εφαρμόζεται μία φορά και μετά επιστρέφει στο NCM."
+
+msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
+msgstr "NCM + RNDIS: ένα καλώδιο που λειτουργεί με παλιά και νέα Windows, macOS και Linux. Τα νεότερα Windows και το Linux εμφανίζουν δύο προσαρμογείς δικτύου. Πυρήνας χωρίς RNDIS δημιουργεί μόνο NCM."
+
+msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
+msgstr "eth0: ο υπολογιστής παίρνει διεύθυνση από το εύρος του κατασκευαστή, όπως τη δίνει το Android, και το Linux ονομάζει τη σύνδεση eth0 αντί για usb0. Τα Windows και το macOS δεν επηρεάζονται."
 
 msgid "USB adapters"
 msgstr "Προσαρμογείς USB"
@@ -675,9 +699,6 @@ msgstr "Προεπιλεγμένη ουρά"
 
 msgid "TCP congestion control"
 msgstr "Έλεγχος συμφόρησης TCP"
-
-msgid "Apply"
-msgstr "Εφαρμογή"
 
 msgid "Mainly affects new TCP connections made by this device. Forwarded hotspot and USB client connections do not automatically use BBR."
 msgstr "Επηρεάζει κυρίως τις νέες συνδέσεις TCP αυτής της συσκευής. Οι προωθούμενες συνδέσεις πελατών hotspot και USB δεν χρησιμοποιούν αυτόματα BBR."
@@ -1057,17 +1078,32 @@ msgstr "Εγγράψιμο"
 msgid "This boot image cannot change the boot"
 msgstr "Αυτή η εικόνα εκκίνησης δεν μπορεί να αλλάξει την εκκίνηση"
 
+msgid "Remaining this year"
+msgstr "Απομένει φέτος"
+
+msgid "Remaining this cycle"
+msgstr "Απομένει σε αυτή την περίοδο"
+
 msgid "%s of %s"
 msgstr "%s από %s"
+
+msgid "The yearly cap is reached"
+msgstr "Το ετήσιο όριο εξαντλήθηκε"
 
 msgid "The monthly cap is reached"
 msgstr "Το μηνιαίο όριο εξαντλήθηκε"
 
+msgid "%d%% of the yearly cap is used"
+msgstr "Χρησιμοποιήθηκε το %d%% του ετήσιου ορίου"
+
 msgid "%d%% of the monthly cap is used"
 msgstr "Χρησιμοποιήθηκε το %d%% του μηνιαίου ορίου"
 
-msgid "This billing cycle"
-msgstr "Αυτή η περίοδος χρέωσης"
+msgid "Used this year"
+msgstr "Χρήση φέτος"
+
+msgid "Used this cycle"
+msgstr "Χρήση σε αυτή την περίοδο"
 
 msgid "Link & traffic"
 msgstr "Ζεύξη και κίνηση"
@@ -1084,8 +1120,8 @@ msgstr "Σύνολο ληφθέντων"
 msgid "Total sent"
 msgstr "Σύνολο απεσταλμένων"
 
-msgid "Used today"
-msgstr "Χρήση σήμερα"
+msgid "Today"
+msgstr "Σήμερα"
 
 msgid "SIM source"
 msgstr "Πηγή SIM"
@@ -1345,6 +1381,9 @@ msgstr "σε χρήση"
 msgid "Uptime %s"
 msgstr "Χρόνος λειτουργίας %s"
 
+msgid "No SIM card"
+msgstr "Δεν υπάρχει κάρτα SIM"
+
 msgid "Radio off"
 msgstr "Ραδιόφωνο ανενεργό"
 
@@ -1398,6 +1437,12 @@ msgstr "Επιτρέπεται"
 
 msgid "Off"
 msgstr "Ανενεργό"
+
+msgid "Roaming now"
+msgstr "Περιαγωγή τώρα"
+
+msgid "Home network"
+msgstr "Οικιακό δίκτυο"
 
 msgid "LTE anchor"
 msgstr "Άγκυρα LTE"
@@ -1788,6 +1833,30 @@ msgstr "Αυτό αφαιρεί την προώθηση DNS ενός πακέτ�
 
 msgid "Repair DNS"
 msgstr "Επισκευή DNS"
+
+msgid "Unsigned packages"
+msgstr "Μη υπογεγραμμένα πακέτα"
+
+msgid "OpenWrt installs only packages signed by a key the device trusts. Allowing unsigned packages lets System > Software install a package file you upload, or one from a feed without a signature; only do this for packages from a source you trust."
+msgstr "Το OpenWrt εγκαθιστά μόνο πακέτα υπογεγραμμένα με κλειδί που εμπιστεύεται η συσκευή. Αν επιτρέψετε μη υπογεγραμμένα πακέτα, το Σύστημα > Λογισμικό μπορεί να εγκαταστήσει αρχείο πακέτου που ανεβάζετε ή πακέτο από πηγή χωρίς υπογραφή· κάντε το μόνο για πακέτα από πηγή που εμπιστεύεστε."
+
+msgid "Unsigned packages are allowed"
+msgstr "Επιτρέπονται μη υπογεγραμμένα πακέτα"
+
+msgid "Only signed packages (default)"
+msgstr "Μόνο υπογεγραμμένα πακέτα (προεπιλογή)"
+
+msgid "Allow signed packages only"
+msgstr "Μόνο υπογεγραμμένα πακέτα"
+
+msgid "Allow unsigned packages"
+msgstr "Να επιτρέπονται μη υπογεγραμμένα πακέτα"
+
+msgid "Allow unsigned packages?"
+msgstr "Να επιτρέπονται μη υπογεγραμμένα πακέτα;"
+
+msgid "A package without a valid signature can contain anything, and it runs as root. Allow it only while you install a package you trust, and switch it off again afterwards."
+msgstr "Ένα πακέτο χωρίς έγκυρη υπογραφή μπορεί να περιέχει οτιδήποτε και εκτελείται ως root. Επιτρέψτε το μόνο όσο εγκαθιστάτε πακέτο που εμπιστεύεστε και απενεργοποιήστε το μετά."
 
 msgid "Packages installed on the device are not part of a release image. An update writes them down, and the new system installs them again at its first boot, once it is online. Until a package is back its settings are set aside."
 msgstr "Τα πακέτα που εγκαταστάθηκαν στη συσκευή δεν ανήκουν στην εικόνα της έκδοσης. Μια ενημέρωση τα καταγράφει και το νέο σύστημα τα εγκαθιστά ξανά στην πρώτη εκκίνηση, μόλις είναι συνδεδεμένο. Μέχρι να επιστρέψει ένα πακέτο, οι ρυθμίσεις του φυλάσσονται στην άκρη."
@@ -2390,8 +2459,17 @@ msgstr "Αυτή η σελίδα άνοιξε μέσω HTTPS και το τερ�
 msgid "The data usage could not be read"
 msgstr "Η χρήση δεδομένων δεν μπόρεσε να διαβαστεί"
 
-msgid "Today"
-msgstr "Σήμερα"
+msgid "Year"
+msgstr "Έτος"
+
+msgid "Month"
+msgstr "Μήνας"
+
+msgid "Used"
+msgstr "Χρήση"
+
+msgid "Days left this year"
+msgstr "Ημέρες που απομένουν φέτος"
 
 msgid "Days left in this cycle"
 msgstr "Ημέρες που απομένουν στην περίοδο"
@@ -2411,11 +2489,17 @@ msgstr "Μηνιαίο όριο"
 msgid "%s, warning at %d%%"
 msgstr "%s, προειδοποίηση στο %d%%"
 
+msgid "Yearly cap"
+msgstr "Ετήσιο όριο"
+
 msgid "Daily quota"
 msgstr "Ημερήσιο όριο"
 
 msgid "The monthly cap is reached: mobile data was turned off. It comes back on when the next cycle starts."
 msgstr "Το μηνιαίο όριο εξαντλήθηκε: τα δεδομένα κινητής απενεργοποιήθηκαν. Ενεργοποιούνται ξανά όταν αρχίσει η επόμενη περίοδος."
+
+msgid "The yearly cap is reached: mobile data was turned off. It comes back on when the next year starts."
+msgstr "Το ετήσιο όριο εξαντλήθηκε: τα δεδομένα κινητής απενεργοποιήθηκαν. Ενεργοποιούνται ξανά όταν αρχίσει το επόμενο έτος."
 
 msgid "The daily quota is reached: mobile data was turned off. It comes back on at midnight."
 msgstr "Το ημερήσιο όριο εξαντλήθηκε: τα δεδομένα κινητής απενεργοποιήθηκαν. Ενεργοποιούνται ξανά τα μεσάνυχτα."
@@ -2483,6 +2567,15 @@ msgstr "Απενεργοποίηση δεδομένων κινητής στο η
 msgid "When today reaches the daily quota, mobile data is turned off until midnight, the quota is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
 msgstr "Όταν η σημερινή χρήση φτάσει το ημερήσιο όριο, τα δεδομένα κινητής απενεργοποιούνται έως τα μεσάνυχτα, έως ότου αυξηθεί το όριο ή απενεργοποιηθεί αυτή η επιλογή. Αν τα ενεργοποιήσετε χειροκίνητα, μένουν ενεργά έως την επόμενη επανεκκίνηση."
 
+msgid "What the operator shows as left is used: the count is corrected to the cap minus it."
+msgstr "Ό,τι δείχνει ο πάροχος ως υπόλοιπο μετρά ως χρήση: ο μετρητής διορθώνεται στο όριο μείον αυτή την τιμή."
+
+msgid "Turn mobile data off at the yearly cap"
+msgstr "Απενεργοποίηση δεδομένων κινητής στο ετήσιο όριο"
+
+msgid "When this year reaches the yearly cap, mobile data is turned off: no internet through the operator until the next year starts, the yearly cap is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
+msgstr "Όταν αυτό το έτος φτάσει το ετήσιο όριο, τα δεδομένα κινητής απενεργοποιούνται: χωρίς internet μέσω του παρόχου μέχρι να αρχίσει το επόμενο έτος, να αυξηθεί το ετήσιο όριο ή να απενεργοποιηθεί ξανά αυτή η επιλογή. Αν ενεργοποιήσετε ξανά χειροκίνητα τα δεδομένα κινητής, μένουν ενεργά μέχρι την επόμενη επανεκκίνηση."
+
 msgid "Both ways"
 msgstr "Και προς τις δύο κατευθύνσεις"
 
@@ -2501,9 +2594,6 @@ msgstr "Μηδενισμός μετρητή"
 msgid "Every day and billing cycle counted so far is forgotten. Counting goes on from now."
 msgstr "Όλες οι ημέρες και οι περίοδοι χρέωσης που μετρήθηκαν ως τώρα ξεχνιούνται. Η μέτρηση συνεχίζεται από τώρα."
 
-msgid "Billing cycle and cap"
-msgstr "Περίοδος χρέωσης και όριο"
-
 msgid "A billing cycle starts on day"
 msgstr "Η περίοδος χρέωσης αρχίζει την ημέρα"
 
@@ -2513,11 +2603,20 @@ msgstr "31: την τελευταία ημέρα κάθε μήνα"
 msgid "Monthly cap (GB, 0: none)"
 msgstr "Μηνιαίο όριο (GB, 0: κανένα)"
 
-msgid "Warning at this percentage of the cap"
-msgstr "Προειδοποίηση σε αυτό το ποσοστό του ορίου"
+msgid "Warning at this percentage of the cap and the yearly cap"
+msgstr "Προειδοποίηση σε αυτό το ποσοστό του ορίου και του ετήσιου ορίου"
 
 msgid "Daily quota (GB, 0: none)"
 msgstr "Ημερήσιο όριο (GB, 0: κανένα)"
+
+msgid "Yearly cap (GB, 0: none)"
+msgstr "Ετήσιο όριο (GB, 0: κανένα)"
+
+msgid "A billing year starts on (MM-DD)"
+msgstr "Το έτος χρέωσης αρχίζει στις (MM-DD)"
+
+msgid "For example 01-01; 02-29 is 02-28 in a common year."
+msgstr "Για παράδειγμα 01-01· η 02-29 είναι 02-28 σε μη δίσεκτο έτος."
 
 msgid "The cap and the daily quota count"
 msgstr "Τι μετρούν το όριο και το ημερήσιο όριο"
@@ -2530,6 +2629,18 @@ msgstr "Χρήση ως τώρα σε αυτή την περίοδο (GB)"
 
 msgid "What the operator shows for this cycle (for example when counting started in the middle of it); the count is corrected to it."
 msgstr "Ό,τι δείχνει ο πάροχος για αυτή την περίοδο (για παράδειγμα αν η μέτρηση ξεκίνησε στη μέση της); ο μετρητής διορθώνεται σε αυτό."
+
+msgid "Used so far this year (GB)"
+msgstr "Χρήση ως τώρα φέτος (GB)"
+
+msgid "Left in this cycle as the operator shows it (GB)"
+msgstr "Απομένει σε αυτή την περίοδο όπως δείχνει ο πάροχος (GB)"
+
+msgid "Left this year as the operator shows it (GB)"
+msgstr "Απομένει φέτος όπως δείχνει ο πάροχος (GB)"
+
+msgid "Billing cycle and cap"
+msgstr "Περίοδος χρέωσης και όριο"
 
 msgid "Current setting"
 msgstr "Τρέχουσα ρύθμιση"
@@ -3540,6 +3651,9 @@ msgstr "Οι πληροφορίες του πίνακα απέτυχαν"
 msgid "The modem is restarting (network locks or a SIM switch): no live signal right now"
 msgstr "The modem is restarting (network locks or a SIM switch): no live signal right now"
 
+msgid "The modem channels are busy with other readings; the live signal follows shortly"
+msgstr "Τα κανάλια του μόντεμ είναι απασχολημένα με άλλες αναγνώσεις· το ζωντανό σήμα έρχεται σύντομα"
+
 msgid "Live signal read failed"
 msgstr "Η ανάγνωση ζωντανού σήματος απέτυχε"
 
@@ -3666,6 +3780,9 @@ msgstr "Μη έγκυρη λειτουργία δικτύου USB"
 
 msgid "Invalid USB network scope"
 msgstr "Μη έγκυρη εμβέλεια δικτύου USB"
+
+msgid "Invalid USB network name"
+msgstr "Μη έγκυρο όνομα δικτύου USB"
 
 msgid "Unknown USB setting"
 msgstr "Άγνωστη ρύθμιση USB"
@@ -3976,6 +4093,9 @@ msgstr "Ο πομπός δεν ακολούθησε τη ρύθμισή του"
 
 msgid "The data roaming setting could not be saved"
 msgstr "Δεν ήταν δυνατή η αποθήκευση της ρύθμισης περιαγωγής δεδομένων"
+
+msgid "The hotspot country could not be set"
+msgstr "Δεν ήταν δυνατός ο ορισμός της χώρας του σημείου πρόσβασης"
 
 msgid "The hotspot setting is saved, but the wireless reload failed"
 msgstr "Η ρύθμιση hotspot αποθηκεύτηκε, αλλά η επαναφόρτωση του ασύρματου απέτυχε"
@@ -4333,33 +4453,3 @@ msgstr "Αυτό το αρχείο είναι παλαιότερο από το �
 
 msgid "The release source was not changed"
 msgstr "Η πηγή έκδοσης δεν άλλαξε"
-
-msgid "No SIM card"
-msgstr "Δεν υπάρχει κάρτα SIM"
-
-msgid "Roaming now"
-msgstr "Περιαγωγή τώρα"
-
-msgid "Home network"
-msgstr "Οικιακό δίκτυο"
-
-msgid "The modem channels are busy with other readings; the live signal follows shortly"
-msgstr "Τα κανάλια του μόντεμ είναι απασχολημένα με άλλες αναγνώσεις· το ζωντανό σήμα έρχεται σύντομα"
-
-msgid "Name on a Linux computer"
-msgstr "Όνομα σε υπολογιστή Linux"
-
-msgid "usb0 (the default)"
-msgstr "usb0 (προεπιλογή)"
-
-msgid "eth0, as with Android"
-msgstr "eth0, όπως στο Android"
-
-msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
-msgstr "NCM + RNDIS: ένα καλώδιο που λειτουργεί με παλιά και νέα Windows, macOS και Linux. Τα νεότερα Windows και το Linux εμφανίζουν δύο προσαρμογείς δικτύου. Πυρήνας χωρίς RNDIS δημιουργεί μόνο NCM."
-
-msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
-msgstr "eth0: ο υπολογιστής παίρνει διεύθυνση από το εύρος του κατασκευαστή, όπως τη δίνει το Android, και το Linux ονομάζει τη σύνδεση eth0 αντί για usb0. Τα Windows και το macOS δεν επηρεάζονται."
-
-msgid "Invalid USB network name"
-msgstr "Μη έγκυρο όνομα δικτύου USB"

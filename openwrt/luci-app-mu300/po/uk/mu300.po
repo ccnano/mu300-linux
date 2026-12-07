@@ -151,6 +151,15 @@ msgstr "OK"
 msgid "Cancel"
 msgstr "Скасувати"
 
+msgid "Hotspot country"
+msgstr "Країна точки доступу"
+
+msgid "The country sets which channels and widths the hotspot may use. Its channel goes back to automatic; a country with no 5 GHz channel outside DFS moves it to 2.4 GHz. Devices on the hotspot are disconnected for a moment."
+msgstr "Країна визначає, які канали й ширину смуги може використовувати точка доступу. Канал повертається в автоматичний режим; країна без каналу 5 ГГц поза DFS переводить її на 2,4 ГГц. Пристрої на точці доступу ненадовго від'єднаються."
+
+msgid "Apply"
+msgstr "Застосувати"
+
 msgid "%d s"
 msgstr "%d с"
 
@@ -649,11 +658,26 @@ msgstr "Постійно"
 msgid "Enable selected protocol"
 msgstr "Увімкнути вибраний протокол"
 
+msgid "Name on a Linux computer"
+msgstr "Ім’я на комп’ютері з Linux"
+
+msgid "usb0 (the default)"
+msgstr "usb0 (типово)"
+
+msgid "eth0, as with Android"
+msgstr "eth0, як в Android"
+
 msgid "Save; apply after reboot"
 msgstr "Зберегти; застосувати після перезавантаження"
 
 msgid "NCM is the default. Windows does not natively support ECM; RNDIS changes enumeration. With Enable selected protocol off, only your choice is saved. Next reboot only applies once, then returns to NCM."
 msgstr "Типово використовується NCM. Windows не підтримує ECM штатно; RNDIS змінює перелічення пристрою. Якщо «Увімкнути вибраний протокол» вимкнено, зберігається лише ваш вибір. «Лише до наступного перезавантаження» застосовується один раз, потім знову використовується NCM."
+
+msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
+msgstr "NCM + RNDIS: один кабель для старих і нових Windows, macOS і Linux. Новіші Windows і Linux показують два мережеві адаптери. Ядро без RNDIS створює лише NCM."
+
+msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
+msgstr "eth0: комп’ютер отримує адресу з діапазону виробника, як її дає Android, і Linux називає з’єднання eth0 замість usb0. Windows і macOS це не стосується."
 
 msgid "USB adapters"
 msgstr "USB-адаптери"
@@ -675,9 +699,6 @@ msgstr "Типова черга"
 
 msgid "TCP congestion control"
 msgstr "Керування перевантаженням TCP"
-
-msgid "Apply"
-msgstr "Застосувати"
 
 msgid "Mainly affects new TCP connections made by this device. Forwarded hotspot and USB client connections do not automatically use BBR."
 msgstr "Впливає переважно на нові TCP-з'єднання самого пристрою. Переслані з'єднання клієнтів точки доступу та USB не переходять на BBR автоматично."
@@ -1057,17 +1078,32 @@ msgstr "Доступне для запису"
 msgid "This boot image cannot change the boot"
 msgstr "Цей завантажувальний образ не може змінювати завантаження"
 
+msgid "Remaining this year"
+msgstr "Залишилося цього року"
+
+msgid "Remaining this cycle"
+msgstr "Залишилося в цьому періоді"
+
 msgid "%s of %s"
 msgstr "%s з %s"
+
+msgid "The yearly cap is reached"
+msgstr "Річний ліміт вичерпано"
 
 msgid "The monthly cap is reached"
 msgstr "Місячний ліміт вичерпано"
 
+msgid "%d%% of the yearly cap is used"
+msgstr "Використано %d%% річного ліміту"
+
 msgid "%d%% of the monthly cap is used"
 msgstr "Використано %d%% місячного ліміту"
 
-msgid "This billing cycle"
-msgstr "Поточний розрахунковий період"
+msgid "Used this year"
+msgstr "Використано цього року"
+
+msgid "Used this cycle"
+msgstr "Використано в цьому періоді"
 
 msgid "Link & traffic"
 msgstr "Канал і трафік"
@@ -1084,8 +1120,8 @@ msgstr "Усього отримано"
 msgid "Total sent"
 msgstr "Усього надіслано"
 
-msgid "Used today"
-msgstr "Використано сьогодні"
+msgid "Today"
+msgstr "Сьогодні"
 
 msgid "SIM source"
 msgstr "Джерело SIM"
@@ -1345,6 +1381,9 @@ msgstr "використовується"
 msgid "Uptime %s"
 msgstr "Час роботи %s"
 
+msgid "No SIM card"
+msgstr "Немає SIM-картки"
+
 msgid "Radio off"
 msgstr "Радіо вимкнено"
 
@@ -1398,6 +1437,12 @@ msgstr "Дозволено"
 
 msgid "Off"
 msgstr "Вимк."
+
+msgid "Roaming now"
+msgstr "Зараз у роумінгу"
+
+msgid "Home network"
+msgstr "Домашня мережа"
 
 msgid "LTE anchor"
 msgstr "Опорна сота LTE"
@@ -1788,6 +1833,30 @@ msgstr "Буде видалено DNS-переадресацію пакета, �
 
 msgid "Repair DNS"
 msgstr "Відновити DNS"
+
+msgid "Unsigned packages"
+msgstr "Непідписані пакети"
+
+msgid "OpenWrt installs only packages signed by a key the device trusts. Allowing unsigned packages lets System > Software install a package file you upload, or one from a feed without a signature; only do this for packages from a source you trust."
+msgstr "OpenWrt встановлює лише пакети, підписані ключем, якому довіряє пристрій. Дозвіл непідписаних пакетів дає змогу в Система > Програмне забезпечення встановити завантажений файл пакета або пакет із джерела без підпису; робіть це лише для пакетів із надійного джерела."
+
+msgid "Unsigned packages are allowed"
+msgstr "Непідписані пакети дозволено"
+
+msgid "Only signed packages (default)"
+msgstr "Лише підписані пакети (типово)"
+
+msgid "Allow signed packages only"
+msgstr "Дозволити лише підписані пакети"
+
+msgid "Allow unsigned packages"
+msgstr "Дозволити непідписані пакети"
+
+msgid "Allow unsigned packages?"
+msgstr "Дозволити непідписані пакети?"
+
+msgid "A package without a valid signature can contain anything, and it runs as root. Allow it only while you install a package you trust, and switch it off again afterwards."
+msgstr "Пакет без дійсного підпису може містити будь-що і працює від root. Дозволяйте це лише на час встановлення довіреного пакета, а потім знову вимкніть."
 
 msgid "Packages installed on the device are not part of a release image. An update writes them down, and the new system installs them again at its first boot, once it is online. Until a package is back its settings are set aside."
 msgstr "Пакети, встановлені на пристрої, не входять до образу випуску. Оновлення записує їх, і нова система встановлює їх знову під час першого запуску, щойно з'явиться інтернет. Поки пакет не повернеться, його налаштування відкладено."
@@ -2390,8 +2459,17 @@ msgstr "Цю сторінку відкрито через HTTPS, а термін
 msgid "The data usage could not be read"
 msgstr "Не вдалося прочитати використання даних"
 
-msgid "Today"
-msgstr "Сьогодні"
+msgid "Year"
+msgstr "Рік"
+
+msgid "Month"
+msgstr "Місяць"
+
+msgid "Used"
+msgstr "Використано"
+
+msgid "Days left this year"
+msgstr "Залишилося днів цього року"
 
 msgid "Days left in this cycle"
 msgstr "Залишилося днів у періоді"
@@ -2411,11 +2489,17 @@ msgstr "Місячний ліміт"
 msgid "%s, warning at %d%%"
 msgstr "%s, попередження при %d%%"
 
+msgid "Yearly cap"
+msgstr "Річний ліміт"
+
 msgid "Daily quota"
 msgstr "Денна квота"
 
 msgid "The monthly cap is reached: mobile data was turned off. It comes back on when the next cycle starts."
 msgstr "Місячний ліміт вичерпано: мобільні дані вимкнено. Вони ввімкнуться знову на початку наступного періоду."
+
+msgid "The yearly cap is reached: mobile data was turned off. It comes back on when the next year starts."
+msgstr "Річний ліміт вичерпано: мобільні дані вимкнено. Вони ввімкнуться знову на початку наступного року."
 
 msgid "The daily quota is reached: mobile data was turned off. It comes back on at midnight."
 msgstr "Денну квоту вичерпано: мобільні дані вимкнено. Вони ввімкнуться опівночі."
@@ -2483,6 +2567,15 @@ msgstr "Вимикати мобільні дані при денній квот�
 msgid "When today reaches the daily quota, mobile data is turned off until midnight, the quota is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
 msgstr "Коли сьогоднішній трафік досягає денної квоти, мобільні дані вимикаються до опівночі, доки квоту не збільшать або доки це не вимкнуть. Якщо ввімкнути мобільні дані вручну, вони залишаться ввімкненими до наступного перезавантаження."
 
+msgid "What the operator shows as left is used: the count is corrected to the cap minus it."
+msgstr "Те, що оператор показує як залишок, вважається використаним: лічильник виправляється на ліміт мінус це значення."
+
+msgid "Turn mobile data off at the yearly cap"
+msgstr "Вимикати мобільні дані при досягненні річного ліміту"
+
+msgid "When this year reaches the yearly cap, mobile data is turned off: no internet through the operator until the next year starts, the yearly cap is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
+msgstr "Коли цього року буде досягнуто річний ліміт, мобільні дані вимкнуться: інтернету через оператора не буде, доки не почнеться наступний рік, не буде збільшено річний ліміт або не буде вимкнено цей параметр. Якщо ввімкнути мобільні дані вручну, вони залишаться ввімкненими до наступного перезавантаження."
+
 msgid "Both ways"
 msgstr "В обидва боки"
 
@@ -2501,9 +2594,6 @@ msgstr "Скинути лічильник"
 msgid "Every day and billing cycle counted so far is forgotten. Counting goes on from now."
 msgstr "Усі враховані дні й розрахункові періоди буде забуто. Облік продовжиться з цього моменту."
 
-msgid "Billing cycle and cap"
-msgstr "Розрахунковий період і ліміт"
-
 msgid "A billing cycle starts on day"
 msgstr "Розрахунковий період починається в день"
 
@@ -2513,11 +2603,20 @@ msgstr "31: в останній день кожного місяця"
 msgid "Monthly cap (GB, 0: none)"
 msgstr "Місячний ліміт (ГБ, 0: немає)"
 
-msgid "Warning at this percentage of the cap"
-msgstr "Попереджати при цьому відсотку ліміту"
+msgid "Warning at this percentage of the cap and the yearly cap"
+msgstr "Попереджати при цьому відсотку ліміту та річного ліміту"
 
 msgid "Daily quota (GB, 0: none)"
 msgstr "Денна квота (ГБ, 0: немає)"
+
+msgid "Yearly cap (GB, 0: none)"
+msgstr "Річний ліміт (ГБ, 0: немає)"
+
+msgid "A billing year starts on (MM-DD)"
+msgstr "Розрахунковий рік починається (MM-DD)"
+
+msgid "For example 01-01; 02-29 is 02-28 in a common year."
+msgstr "Наприклад, 01-01; 02-29 у невисокосний рік — це 02-28."
 
 msgid "The cap and the daily quota count"
 msgstr "Що враховують ліміт і денна квота"
@@ -2530,6 +2629,18 @@ msgstr "Уже використано в цьому періоді (ГБ)"
 
 msgid "What the operator shows for this cycle (for example when counting started in the middle of it); the count is corrected to it."
 msgstr "Скільки показує оператор за цей період (наприклад, якщо облік почався посередині); лічильник буде виправлено до цього значення."
+
+msgid "Used so far this year (GB)"
+msgstr "Уже використано цього року (ГБ)"
+
+msgid "Left in this cycle as the operator shows it (GB)"
+msgstr "Залишилося в цьому періоді за даними оператора (ГБ)"
+
+msgid "Left this year as the operator shows it (GB)"
+msgstr "Залишилося цього року за даними оператора (ГБ)"
+
+msgid "Billing cycle and cap"
+msgstr "Розрахунковий період і ліміт"
 
 msgid "Current setting"
 msgstr "Поточне налаштування"
@@ -3540,6 +3651,9 @@ msgstr "Помилка отримання даних панелі"
 msgid "The modem is restarting (network locks or a SIM switch): no live signal right now"
 msgstr "The modem is restarting (network locks or a SIM switch): no live signal right now"
 
+msgid "The modem channels are busy with other readings; the live signal follows shortly"
+msgstr "Канали модема зайняті іншими зчитуваннями; живий сигнал з'явиться незабаром"
+
 msgid "Live signal read failed"
 msgstr "Помилка зчитування поточного сигналу"
 
@@ -3666,6 +3780,9 @@ msgstr "Неприпустимий режим USB-мережі"
 
 msgid "Invalid USB network scope"
 msgstr "Неприпустима область дії USB-мережі"
+
+msgid "Invalid USB network name"
+msgstr "Неприпустиме ім’я USB-мережі"
 
 msgid "Unknown USB setting"
 msgstr "Невідоме налаштування USB"
@@ -3976,6 +4093,9 @@ msgstr "Радіо не виконало своє налаштування"
 
 msgid "The data roaming setting could not be saved"
 msgstr "Не вдалося зберегти налаштування роумінгу даних"
+
+msgid "The hotspot country could not be set"
+msgstr "Не вдалося задати країну точки доступу"
 
 msgid "The hotspot setting is saved, but the wireless reload failed"
 msgstr "Налаштування точки доступу збережено, але перезавантаження бездротової мережі не вдалося"
@@ -4333,33 +4453,3 @@ msgstr "Цей файл старіший за встановлене: потрі
 
 msgid "The release source was not changed"
 msgstr "Джерело випуску не змінено"
-
-msgid "No SIM card"
-msgstr "Немає SIM-картки"
-
-msgid "Roaming now"
-msgstr "Зараз у роумінгу"
-
-msgid "Home network"
-msgstr "Домашня мережа"
-
-msgid "The modem channels are busy with other readings; the live signal follows shortly"
-msgstr "Канали модема зайняті іншими зчитуваннями; живий сигнал з'явиться незабаром"
-
-msgid "Name on a Linux computer"
-msgstr "Ім’я на комп’ютері з Linux"
-
-msgid "usb0 (the default)"
-msgstr "usb0 (типово)"
-
-msgid "eth0, as with Android"
-msgstr "eth0, як в Android"
-
-msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
-msgstr "NCM + RNDIS: один кабель для старих і нових Windows, macOS і Linux. Новіші Windows і Linux показують два мережеві адаптери. Ядро без RNDIS створює лише NCM."
-
-msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
-msgstr "eth0: комп’ютер отримує адресу з діапазону виробника, як її дає Android, і Linux називає з’єднання eth0 замість usb0. Windows і macOS це не стосується."
-
-msgid "Invalid USB network name"
-msgstr "Неприпустиме ім’я USB-мережі"

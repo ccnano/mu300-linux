@@ -151,6 +151,15 @@ msgstr "OK"
 msgid "Cancel"
 msgstr "Batal"
 
+msgid "Hotspot country"
+msgstr "Negara hotspot"
+
+msgid "The country sets which channels and widths the hotspot may use. Its channel goes back to automatic; a country with no 5 GHz channel outside DFS moves it to 2.4 GHz. Devices on the hotspot are disconnected for a moment."
+msgstr "Negara menentukan kanal dan lebar yang boleh dipakai hotspot. Kanalnya kembali ke otomatis; negara tanpa kanal 5 GHz di luar DFS memindahkannya ke 2,4 GHz. Perangkat di hotspot terputus sesaat."
+
+msgid "Apply"
+msgstr "Terapkan"
+
 msgid "%d s"
 msgstr "%d dtk"
 
@@ -649,11 +658,26 @@ msgstr "Permanen"
 msgid "Enable selected protocol"
 msgstr "Aktifkan protokol terpilih"
 
+msgid "Name on a Linux computer"
+msgstr "Nama di komputer Linux"
+
+msgid "usb0 (the default)"
+msgstr "usb0 (bawaan)"
+
+msgid "eth0, as with Android"
+msgstr "eth0, seperti di Android"
+
 msgid "Save; apply after reboot"
 msgstr "Simpan; terapkan setelah boot ulang"
 
 msgid "NCM is the default. Windows does not natively support ECM; RNDIS changes enumeration. With Enable selected protocol off, only your choice is saved. Next reboot only applies once, then returns to NCM."
 msgstr "NCM adalah bawaan. Windows tidak mendukung ECM secara native; RNDIS mengubah enumerasi. Jika Aktifkan protokol terpilih mati, hanya pilihan Anda yang disimpan. Hanya boot ulang berikutnya diterapkan sekali, lalu kembali ke NCM."
+
+msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
+msgstr "NCM + RNDIS: satu kabel yang berfungsi di Windows lama dan baru, macOS, dan Linux. Windows yang lebih baru dan Linux menampilkan dua adaptor jaringan. Kernel tanpa RNDIS hanya membuat NCM."
+
+msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
+msgstr "eth0: komputer mendapat alamat dari rentang produsen, seperti yang diberikan Android, dan Linux menamai koneksinya eth0, bukan usb0. Windows dan macOS tidak terpengaruh."
 
 msgid "USB adapters"
 msgstr "Adaptor USB"
@@ -675,9 +699,6 @@ msgstr "Antrean bawaan"
 
 msgid "TCP congestion control"
 msgstr "Kontrol kemacetan TCP"
-
-msgid "Apply"
-msgstr "Terapkan"
 
 msgid "Mainly affects new TCP connections made by this device. Forwarded hotspot and USB client connections do not automatically use BBR."
 msgstr "Terutama memengaruhi koneksi TCP baru dari perangkat ini. Koneksi klien hotspot dan USB yang diteruskan tidak otomatis memakai BBR."
@@ -1057,17 +1078,32 @@ msgstr "Dapat ditulis"
 msgid "This boot image cannot change the boot"
 msgstr "Image boot ini tidak dapat mengubah boot"
 
+msgid "Remaining this year"
+msgstr "Sisa tahun ini"
+
+msgid "Remaining this cycle"
+msgstr "Sisa siklus ini"
+
 msgid "%s of %s"
 msgstr "%s dari %s"
+
+msgid "The yearly cap is reached"
+msgstr "Batas tahunan tercapai"
 
 msgid "The monthly cap is reached"
 msgstr "Batas bulanan tercapai"
 
+msgid "%d%% of the yearly cap is used"
+msgstr "%d%% dari batas tahunan terpakai"
+
 msgid "%d%% of the monthly cap is used"
 msgstr "%d%% dari batas bulanan terpakai"
 
-msgid "This billing cycle"
-msgstr "Siklus tagihan ini"
+msgid "Used this year"
+msgstr "Terpakai tahun ini"
+
+msgid "Used this cycle"
+msgstr "Terpakai dalam siklus ini"
 
 msgid "Link & traffic"
 msgstr "Link & lalu lintas"
@@ -1084,8 +1120,8 @@ msgstr "Total diterima"
 msgid "Total sent"
 msgstr "Total dikirim"
 
-msgid "Used today"
-msgstr "Terpakai hari ini"
+msgid "Today"
+msgstr "Hari ini"
 
 msgid "SIM source"
 msgstr "Sumber SIM"
@@ -1345,6 +1381,9 @@ msgstr "digunakan"
 msgid "Uptime %s"
 msgstr "Waktu aktif %s"
 
+msgid "No SIM card"
+msgstr "Tidak ada kartu SIM"
+
 msgid "Radio off"
 msgstr "Radio mati"
 
@@ -1398,6 +1437,12 @@ msgstr "Diizinkan"
 
 msgid "Off"
 msgstr "Mati"
+
+msgid "Roaming now"
+msgstr "Sedang roaming"
+
+msgid "Home network"
+msgstr "Jaringan asal"
 
 msgid "LTE anchor"
 msgstr "Anchor LTE"
@@ -1788,6 +1833,30 @@ msgstr "Ini menghapus penerusan DNS milik paket yang sudah tidak terpasang. Jika
 
 msgid "Repair DNS"
 msgstr "Perbaiki DNS"
+
+msgid "Unsigned packages"
+msgstr "Paket tanpa tanda tangan"
+
+msgid "OpenWrt installs only packages signed by a key the device trusts. Allowing unsigned packages lets System > Software install a package file you upload, or one from a feed without a signature; only do this for packages from a source you trust."
+msgstr "OpenWrt hanya memasang paket yang ditandatangani kunci yang dipercaya perangkat. Mengizinkan paket tanpa tanda tangan memungkinkan Sistem > Perangkat Lunak memasang berkas paket yang Anda unggah atau paket dari sumber tanpa tanda tangan; lakukan hanya untuk paket dari sumber tepercaya."
+
+msgid "Unsigned packages are allowed"
+msgstr "Paket tanpa tanda tangan diizinkan"
+
+msgid "Only signed packages (default)"
+msgstr "Hanya paket bertanda tangan (bawaan)"
+
+msgid "Allow signed packages only"
+msgstr "Izinkan hanya paket bertanda tangan"
+
+msgid "Allow unsigned packages"
+msgstr "Izinkan paket tanpa tanda tangan"
+
+msgid "Allow unsigned packages?"
+msgstr "Izinkan paket tanpa tanda tangan?"
+
+msgid "A package without a valid signature can contain anything, and it runs as root. Allow it only while you install a package you trust, and switch it off again afterwards."
+msgstr "Paket tanpa tanda tangan yang sah bisa berisi apa saja dan berjalan sebagai root. Izinkan hanya saat memasang paket tepercaya, lalu matikan lagi setelahnya."
 
 msgid "Packages installed on the device are not part of a release image. An update writes them down, and the new system installs them again at its first boot, once it is online. Until a package is back its settings are set aside."
 msgstr "Paket yang dipasang di perangkat bukan bagian dari image rilis. Pembaruan mencatatnya, dan sistem baru memasangnya kembali saat boot pertama, begitu terhubung ke internet. Sampai paket kembali, pengaturannya disisihkan."
@@ -2390,8 +2459,17 @@ msgstr "Halaman ini dibuka lewat HTTPS, dan terminal disajikan lewat HTTP di LAN
 msgid "The data usage could not be read"
 msgstr "Penggunaan data tidak dapat dibaca"
 
-msgid "Today"
-msgstr "Hari ini"
+msgid "Year"
+msgstr "Tahun"
+
+msgid "Month"
+msgstr "Bulan"
+
+msgid "Used"
+msgstr "Terpakai"
+
+msgid "Days left this year"
+msgstr "Sisa hari tahun ini"
 
 msgid "Days left in this cycle"
 msgstr "Sisa hari dalam siklus"
@@ -2411,11 +2489,17 @@ msgstr "Batas bulanan"
 msgid "%s, warning at %d%%"
 msgstr "%s, peringatan pada %d%%"
 
+msgid "Yearly cap"
+msgstr "Batas tahunan"
+
 msgid "Daily quota"
 msgstr "Kuota harian"
 
 msgid "The monthly cap is reached: mobile data was turned off. It comes back on when the next cycle starts."
 msgstr "Batas bulanan tercapai: data seluler dimatikan. Data akan menyala lagi saat siklus berikutnya dimulai."
+
+msgid "The yearly cap is reached: mobile data was turned off. It comes back on when the next year starts."
+msgstr "Batas tahunan tercapai: data seluler dimatikan. Data akan menyala lagi saat tahun berikutnya dimulai."
 
 msgid "The daily quota is reached: mobile data was turned off. It comes back on at midnight."
 msgstr "Kuota harian tercapai: data seluler dimatikan. Data akan aktif lagi tengah malam."
@@ -2483,6 +2567,15 @@ msgstr "Matikan data seluler saat kuota harian tercapai"
 msgid "When today reaches the daily quota, mobile data is turned off until midnight, the quota is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
 msgstr "Saat pemakaian hari ini mencapai kuota harian, data seluler dimatikan sampai tengah malam, sampai kuota dinaikkan, atau sampai opsi ini dimatikan lagi. Menyalakan data seluler secara manual membuatnya tetap aktif sampai boot ulang berikutnya."
 
+msgid "What the operator shows as left is used: the count is corrected to the cap minus it."
+msgstr "Yang ditampilkan operator sebagai sisa dihitung sebagai terpakai: hitungan dikoreksi ke batas dikurangi nilai itu."
+
+msgid "Turn mobile data off at the yearly cap"
+msgstr "Matikan data seluler saat batas tahunan tercapai"
+
+msgid "When this year reaches the yearly cap, mobile data is turned off: no internet through the operator until the next year starts, the yearly cap is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
+msgstr "Saat tahun ini mencapai batas tahunan, data seluler dimatikan: tidak ada internet melalui operator sampai tahun berikutnya dimulai, batas tahunan dinaikkan, atau opsi ini dimatikan lagi. Data seluler yang dinyalakan kembali secara manual tetap menyala sampai reboot berikutnya."
+
 msgid "Both ways"
 msgstr "Dua arah"
 
@@ -2501,9 +2594,6 @@ msgstr "Hapus hitungan"
 msgid "Every day and billing cycle counted so far is forgotten. Counting goes on from now."
 msgstr "Semua hari dan siklus tagihan yang dihitung sejauh ini dilupakan. Penghitungan berlanjut mulai sekarang."
 
-msgid "Billing cycle and cap"
-msgstr "Siklus tagihan dan batas"
-
 msgid "A billing cycle starts on day"
 msgstr "Siklus tagihan dimulai pada tanggal"
 
@@ -2513,11 +2603,20 @@ msgstr "31: pada hari terakhir setiap bulan"
 msgid "Monthly cap (GB, 0: none)"
 msgstr "Batas bulanan (GB, 0: tidak ada)"
 
-msgid "Warning at this percentage of the cap"
-msgstr "Peringatkan pada persentase batas ini"
+msgid "Warning at this percentage of the cap and the yearly cap"
+msgstr "Peringatkan pada persentase batas dan batas tahunan ini"
 
 msgid "Daily quota (GB, 0: none)"
 msgstr "Kuota harian (GB, 0: tidak ada)"
+
+msgid "Yearly cap (GB, 0: none)"
+msgstr "Batas tahunan (GB, 0: tidak ada)"
+
+msgid "A billing year starts on (MM-DD)"
+msgstr "Tahun tagihan dimulai pada (MM-DD)"
+
+msgid "For example 01-01; 02-29 is 02-28 in a common year."
+msgstr "Misalnya 01-01; 02-29 menjadi 02-28 pada tahun biasa."
 
 msgid "The cap and the daily quota count"
 msgstr "Yang dihitung batas dan kuota harian"
@@ -2530,6 +2629,18 @@ msgstr "Terpakai sejauh ini dalam siklus ini (GB)"
 
 msgid "What the operator shows for this cycle (for example when counting started in the middle of it); the count is corrected to it."
 msgstr "Yang ditampilkan operator untuk siklus ini (misalnya jika penghitungan dimulai di tengah siklus); hitungan dikoreksi sesuai nilai itu."
+
+msgid "Used so far this year (GB)"
+msgstr "Terpakai sejauh ini tahun ini (GB)"
+
+msgid "Left in this cycle as the operator shows it (GB)"
+msgstr "Sisa dalam siklus ini menurut operator (GB)"
+
+msgid "Left this year as the operator shows it (GB)"
+msgstr "Sisa tahun ini menurut operator (GB)"
+
+msgid "Billing cycle and cap"
+msgstr "Siklus tagihan dan batas"
 
 msgid "Current setting"
 msgstr "Pengaturan saat ini"
@@ -3540,6 +3651,9 @@ msgstr "Gagal memuat info dasbor"
 msgid "The modem is restarting (network locks or a SIM switch): no live signal right now"
 msgstr "The modem is restarting (network locks or a SIM switch): no live signal right now"
 
+msgid "The modem channels are busy with other readings; the live signal follows shortly"
+msgstr "Kanal modem sedang sibuk dengan pembacaan lain; sinyal langsung segera menyusul"
+
 msgid "Live signal read failed"
 msgstr "Gagal membaca sinyal langsung"
 
@@ -3666,6 +3780,9 @@ msgstr "Mode jaringan USB tidak valid"
 
 msgid "Invalid USB network scope"
 msgstr "Cakupan jaringan USB tidak valid"
+
+msgid "Invalid USB network name"
+msgstr "Nama jaringan USB tidak valid"
 
 msgid "Unknown USB setting"
 msgstr "Pengaturan USB tidak diketahui"
@@ -3976,6 +4093,9 @@ msgstr "Radio tidak mengikuti pengaturannya"
 
 msgid "The data roaming setting could not be saved"
 msgstr "Pengaturan roaming data tidak dapat disimpan"
+
+msgid "The hotspot country could not be set"
+msgstr "Negara hotspot tidak dapat diatur"
 
 msgid "The hotspot setting is saved, but the wireless reload failed"
 msgstr "Pengaturan hotspot tersimpan, tetapi memuat ulang nirkabel gagal"
@@ -4333,33 +4453,3 @@ msgstr "Berkas ini lebih lama daripada yang terpasang: perlu konfirmasi"
 
 msgid "The release source was not changed"
 msgstr "Sumber rilis tidak diubah"
-
-msgid "No SIM card"
-msgstr "Tidak ada kartu SIM"
-
-msgid "Roaming now"
-msgstr "Sedang roaming"
-
-msgid "Home network"
-msgstr "Jaringan asal"
-
-msgid "The modem channels are busy with other readings; the live signal follows shortly"
-msgstr "Kanal modem sedang sibuk dengan pembacaan lain; sinyal langsung segera menyusul"
-
-msgid "Name on a Linux computer"
-msgstr "Nama di komputer Linux"
-
-msgid "usb0 (the default)"
-msgstr "usb0 (bawaan)"
-
-msgid "eth0, as with Android"
-msgstr "eth0, seperti di Android"
-
-msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
-msgstr "NCM + RNDIS: satu kabel yang berfungsi di Windows lama dan baru, macOS, dan Linux. Windows yang lebih baru dan Linux menampilkan dua adaptor jaringan. Kernel tanpa RNDIS hanya membuat NCM."
-
-msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
-msgstr "eth0: komputer mendapat alamat dari rentang produsen, seperti yang diberikan Android, dan Linux menamai koneksinya eth0, bukan usb0. Windows dan macOS tidak terpengaruh."
-
-msgid "Invalid USB network name"
-msgstr "Nama jaringan USB tidak valid"

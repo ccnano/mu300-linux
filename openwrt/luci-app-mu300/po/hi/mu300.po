@@ -151,6 +151,15 @@ msgstr "ठीक है"
 msgid "Cancel"
 msgstr "रद्द करें"
 
+msgid "Hotspot country"
+msgstr "हॉटस्पॉट का देश"
+
+msgid "The country sets which channels and widths the hotspot may use. Its channel goes back to automatic; a country with no 5 GHz channel outside DFS moves it to 2.4 GHz. Devices on the hotspot are disconnected for a moment."
+msgstr "देश तय करता है कि हॉटस्पॉट कौन-से चैनल और चौड़ाई इस्तेमाल कर सकता है। इसका चैनल फिर स्वचालित हो जाता है; जिस देश में DFS के बाहर कोई 5 GHz चैनल नहीं है, वह इसे 2.4 GHz पर ले जाता है। हॉटस्पॉट से जुड़े डिवाइस कुछ पल के लिए कट जाते हैं।"
+
+msgid "Apply"
+msgstr "लागू करें"
+
 msgid "%d s"
 msgstr "%d से"
 
@@ -649,11 +658,26 @@ msgstr "स्थायी"
 msgid "Enable selected protocol"
 msgstr "चयनित प्रोटोकॉल सक्षम करें"
 
+msgid "Name on a Linux computer"
+msgstr "Linux कंप्यूटर पर नाम"
+
+msgid "usb0 (the default)"
+msgstr "usb0 (डिफ़ॉल्ट)"
+
+msgid "eth0, as with Android"
+msgstr "eth0, Android की तरह"
+
 msgid "Save; apply after reboot"
 msgstr "सहेजें; रीबूट के बाद लागू करें"
 
 msgid "NCM is the default. Windows does not natively support ECM; RNDIS changes enumeration. With Enable selected protocol off, only your choice is saved. Next reboot only applies once, then returns to NCM."
 msgstr "NCM डिफ़ॉल्ट है। Windows में ECM का मूल समर्थन नहीं है; RNDIS एन्यूमरेशन बदल देता है। “चयनित प्रोटोकॉल सक्षम करें” बंद होने पर केवल आपका चयन सहेजा जाता है। “केवल अगला रीबूट” एक बार लागू होता है, फिर NCM पर लौट आता है।"
+
+msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
+msgstr "NCM + RNDIS: एक केबल जो पुराने और नए Windows, macOS और Linux पर काम करती है। नए Windows और Linux दो नेटवर्क एडेप्टर दिखाते हैं। RNDIS के बिना कर्नेल केवल NCM बनाता है।"
+
+msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
+msgstr "eth0: कंप्यूटर को निर्माता की रेंज से पता मिलता है, जैसा Android देता है, और Linux कनेक्शन को usb0 के बजाय eth0 नाम देता है। Windows और macOS पर असर नहीं पड़ता।"
 
 msgid "USB adapters"
 msgstr "USB एडेप्टर"
@@ -675,9 +699,6 @@ msgstr "डिफ़ॉल्ट कतार"
 
 msgid "TCP congestion control"
 msgstr "TCP कंजेशन नियंत्रण"
-
-msgid "Apply"
-msgstr "लागू करें"
 
 msgid "Mainly affects new TCP connections made by this device. Forwarded hotspot and USB client connections do not automatically use BBR."
 msgstr "मुख्य रूप से इस डिवाइस के नए TCP कनेक्शन प्रभावित होते हैं। हॉटस्पॉट और USB क्लाइंट के अग्रेषित कनेक्शन अपने आप BBR का उपयोग नहीं करते।"
@@ -1057,17 +1078,32 @@ msgstr "लिखने योग्य"
 msgid "This boot image cannot change the boot"
 msgstr "यह बूट इमेज बूट नहीं बदल सकती"
 
+msgid "Remaining this year"
+msgstr "इस वर्ष शेष"
+
+msgid "Remaining this cycle"
+msgstr "इस चक्र में शेष"
+
 msgid "%s of %s"
 msgstr "%s / %s"
+
+msgid "The yearly cap is reached"
+msgstr "वार्षिक सीमा पूरी हो गई"
 
 msgid "The monthly cap is reached"
 msgstr "मासिक सीमा पूरी हो गई"
 
+msgid "%d%% of the yearly cap is used"
+msgstr "वार्षिक सीमा का %d%% उपयोग हुआ"
+
 msgid "%d%% of the monthly cap is used"
 msgstr "मासिक सीमा का %d%% उपयोग हुआ"
 
-msgid "This billing cycle"
-msgstr "यह बिलिंग चक्र"
+msgid "Used this year"
+msgstr "इस वर्ष उपयोग"
+
+msgid "Used this cycle"
+msgstr "इस चक्र में उपयोग"
 
 msgid "Link & traffic"
 msgstr "लिंक और ट्रैफ़िक"
@@ -1084,8 +1120,8 @@ msgstr "कुल प्राप्त"
 msgid "Total sent"
 msgstr "कुल भेजा गया"
 
-msgid "Used today"
-msgstr "आज उपयोग किया"
+msgid "Today"
+msgstr "आज"
 
 msgid "SIM source"
 msgstr "SIM स्रोत"
@@ -1345,6 +1381,9 @@ msgstr "उपयोग में"
 msgid "Uptime %s"
 msgstr "अपटाइम %s"
 
+msgid "No SIM card"
+msgstr "कोई SIM कार्ड नहीं"
+
 msgid "Radio off"
 msgstr "रेडियो बंद"
 
@@ -1398,6 +1437,12 @@ msgstr "अनुमत"
 
 msgid "Off"
 msgstr "बंद"
+
+msgid "Roaming now"
+msgstr "अभी रोमिंग में"
+
+msgid "Home network"
+msgstr "होम नेटवर्क"
 
 msgid "LTE anchor"
 msgstr "LTE एंकर"
@@ -1788,6 +1833,30 @@ msgstr "यह उस पैकेज का DNS फ़ॉरवर्डर ह
 
 msgid "Repair DNS"
 msgstr "DNS ठीक करें"
+
+msgid "Unsigned packages"
+msgstr "बिना हस्ताक्षर वाले पैकेज"
+
+msgid "OpenWrt installs only packages signed by a key the device trusts. Allowing unsigned packages lets System > Software install a package file you upload, or one from a feed without a signature; only do this for packages from a source you trust."
+msgstr "OpenWrt केवल वही पैकेज इंस्टॉल करता है जिन पर डिवाइस के भरोसेमंद कुंजी के हस्ताक्षर हों। बिना हस्ताक्षर वाले पैकेज की अनुमति देने से सिस्टम > सॉफ़्टवेयर आपकी अपलोड की गई पैकेज फ़ाइल या बिना हस्ताक्षर वाले स्रोत का पैकेज इंस्टॉल कर सकता है; ऐसा केवल भरोसेमंद स्रोत के पैकेज के लिए करें।"
+
+msgid "Unsigned packages are allowed"
+msgstr "बिना हस्ताक्षर वाले पैकेज की अनुमति है"
+
+msgid "Only signed packages (default)"
+msgstr "केवल हस्ताक्षरित पैकेज (डिफ़ॉल्ट)"
+
+msgid "Allow signed packages only"
+msgstr "केवल हस्ताक्षरित पैकेज की अनुमति दें"
+
+msgid "Allow unsigned packages"
+msgstr "बिना हस्ताक्षर वाले पैकेज की अनुमति दें"
+
+msgid "Allow unsigned packages?"
+msgstr "बिना हस्ताक्षर वाले पैकेज की अनुमति दें?"
+
+msgid "A package without a valid signature can contain anything, and it runs as root. Allow it only while you install a package you trust, and switch it off again afterwards."
+msgstr "वैध हस्ताक्षर के बिना पैकेज में कुछ भी हो सकता है, और वह root के रूप में चलता है। इसकी अनुमति केवल भरोसेमंद पैकेज इंस्टॉल करते समय दें, फिर इसे बंद कर दें।"
 
 msgid "Packages installed on the device are not part of a release image. An update writes them down, and the new system installs them again at its first boot, once it is online. Until a package is back its settings are set aside."
 msgstr "डिवाइस पर इंस्टॉल किए गए पैकेज रिलीज़ इमेज का हिस्सा नहीं होते। अपडेट उन्हें दर्ज करता है, और नया सिस्टम पहली बार चालू होने पर, ऑनलाइन होते ही, उन्हें फिर से इंस्टॉल करता है। पैकेज वापस आने तक उसकी सेटिंग्स अलग रखी जाती हैं।"
@@ -2390,8 +2459,17 @@ msgstr "यह पेज HTTPS से खोला गया है, और ट�
 msgid "The data usage could not be read"
 msgstr "डेटा उपयोग पढ़ा नहीं जा सका"
 
-msgid "Today"
-msgstr "आज"
+msgid "Year"
+msgstr "वर्ष"
+
+msgid "Month"
+msgstr "माह"
+
+msgid "Used"
+msgstr "उपयोग"
+
+msgid "Days left this year"
+msgstr "इस वर्ष शेष दिन"
 
 msgid "Days left in this cycle"
 msgstr "चक्र में शेष दिन"
@@ -2411,11 +2489,17 @@ msgstr "मासिक सीमा"
 msgid "%s, warning at %d%%"
 msgstr "%s, %d%% पर चेतावनी"
 
+msgid "Yearly cap"
+msgstr "वार्षिक सीमा"
+
 msgid "Daily quota"
 msgstr "दैनिक कोटा"
 
 msgid "The monthly cap is reached: mobile data was turned off. It comes back on when the next cycle starts."
 msgstr "मासिक सीमा पूरी हो गई: मोबाइल डेटा बंद कर दिया गया। अगला चक्र शुरू होने पर यह फिर चालू होगा।"
+
+msgid "The yearly cap is reached: mobile data was turned off. It comes back on when the next year starts."
+msgstr "वार्षिक सीमा पूरी हो गई: मोबाइल डेटा बंद कर दिया गया। अगला वर्ष शुरू होने पर यह फिर चालू होगा।"
 
 msgid "The daily quota is reached: mobile data was turned off. It comes back on at midnight."
 msgstr "दैनिक कोटा पूरा हो गया: मोबाइल डेटा बंद कर दिया गया। यह आधी रात को फिर चालू होगा।"
@@ -2483,6 +2567,15 @@ msgstr "दैनिक कोटे पर मोबाइल डेटा ब�
 msgid "When today reaches the daily quota, mobile data is turned off until midnight, the quota is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
 msgstr "जब आज का उपयोग दैनिक कोटे तक पहुँचता है, तो मोबाइल डेटा आधी रात तक, कोटा बढ़ाए जाने तक या इसे फिर से बंद किए जाने तक बंद रहता है। मोबाइल डेटा को हाथ से चालू करने पर वह अगले रीबूट तक चालू रहता है।"
 
+msgid "What the operator shows as left is used: the count is corrected to the cap minus it."
+msgstr "ऑपरेटर जो शेष दिखाता है वह उपयोग हुआ माना जाता है: गिनती को सीमा में से उस मान को घटाकर सुधारा जाता है।"
+
+msgid "Turn mobile data off at the yearly cap"
+msgstr "वार्षिक सीमा पर मोबाइल डेटा बंद करें"
+
+msgid "When this year reaches the yearly cap, mobile data is turned off: no internet through the operator until the next year starts, the yearly cap is raised or this is turned off again. Turning mobile data back on by hand keeps it on until the next reboot."
+msgstr "जब यह वर्ष वार्षिक सीमा तक पहुँचेगा, मोबाइल डेटा बंद हो जाएगा: अगला वर्ष शुरू होने, वार्षिक सीमा बढ़ाने या यह विकल्प फिर बंद करने तक ऑपरेटर से इंटरनेट नहीं मिलेगा। मोबाइल डेटा हाथ से फिर चालू करने पर वह अगले रीबूट तक चालू रहता है।"
+
 msgid "Both ways"
 msgstr "दोनों दिशाएँ"
 
@@ -2501,9 +2594,6 @@ msgstr "गिनती साफ़ करें"
 msgid "Every day and billing cycle counted so far is forgotten. Counting goes on from now."
 msgstr "अब तक गिने गए सभी दिन और बिलिंग चक्र भुला दिए जाएँगे। गिनती अभी से जारी रहेगी।"
 
-msgid "Billing cycle and cap"
-msgstr "बिलिंग चक्र और सीमा"
-
 msgid "A billing cycle starts on day"
 msgstr "बिलिंग चक्र इस दिन शुरू होता है"
 
@@ -2513,11 +2603,20 @@ msgstr "31: हर महीने के अंतिम दिन"
 msgid "Monthly cap (GB, 0: none)"
 msgstr "मासिक सीमा (GB, 0: कोई नहीं)"
 
-msgid "Warning at this percentage of the cap"
-msgstr "सीमा के इस प्रतिशत पर चेतावनी दें"
+msgid "Warning at this percentage of the cap and the yearly cap"
+msgstr "सीमा और वार्षिक सीमा के इस प्रतिशत पर चेतावनी दें"
 
 msgid "Daily quota (GB, 0: none)"
 msgstr "दैनिक कोटा (GB, 0: कोई नहीं)"
+
+msgid "Yearly cap (GB, 0: none)"
+msgstr "वार्षिक सीमा (GB, 0: कोई नहीं)"
+
+msgid "A billing year starts on (MM-DD)"
+msgstr "बिलिंग वर्ष इस दिन शुरू होता है (MM-DD)"
+
+msgid "For example 01-01; 02-29 is 02-28 in a common year."
+msgstr "उदाहरण के लिए 01-01; सामान्य वर्ष में 02-29 के स्थान पर 02-28 होता है।"
 
 msgid "The cap and the daily quota count"
 msgstr "सीमा और दैनिक कोटा क्या गिनते हैं"
@@ -2530,6 +2629,18 @@ msgstr "इस चक्र में अब तक उपयोग (GB)"
 
 msgid "What the operator shows for this cycle (for example when counting started in the middle of it); the count is corrected to it."
 msgstr "ऑपरेटर इस चक्र के लिए जो दिखाता है (उदाहरण के लिए जब गिनती चक्र के बीच में शुरू हुई); गिनती उसी के अनुसार सुधारी जाती है।"
+
+msgid "Used so far this year (GB)"
+msgstr "इस वर्ष अब तक उपयोग (GB)"
+
+msgid "Left in this cycle as the operator shows it (GB)"
+msgstr "इस चक्र में ऑपरेटर के अनुसार शेष (GB)"
+
+msgid "Left this year as the operator shows it (GB)"
+msgstr "इस वर्ष ऑपरेटर के अनुसार शेष (GB)"
+
+msgid "Billing cycle and cap"
+msgstr "बिलिंग चक्र और सीमा"
 
 msgid "Current setting"
 msgstr "वर्तमान सेटिंग"
@@ -3540,6 +3651,9 @@ msgstr "डैशबोर्ड जानकारी प्राप्त न
 msgid "The modem is restarting (network locks or a SIM switch): no live signal right now"
 msgstr "The modem is restarting (network locks or a SIM switch): no live signal right now"
 
+msgid "The modem channels are busy with other readings; the live signal follows shortly"
+msgstr "मॉडेम चैनल अन्य रीडिंग में व्यस्त हैं; लाइव सिग्नल जल्द आएगा"
+
 msgid "Live signal read failed"
 msgstr "लाइव सिग्नल पढ़ना विफल"
 
@@ -3666,6 +3780,9 @@ msgstr "अमान्य USB नेटवर्क मोड"
 
 msgid "Invalid USB network scope"
 msgstr "अमान्य USB नेटवर्क अवधि"
+
+msgid "Invalid USB network name"
+msgstr "अमान्य USB नेटवर्क नाम"
 
 msgid "Unknown USB setting"
 msgstr "अज्ञात USB सेटिंग"
@@ -3976,6 +4093,9 @@ msgstr "रेडियो ने अपनी सेटिंग का पा�
 
 msgid "The data roaming setting could not be saved"
 msgstr "डेटा रोमिंग सेटिंग सहेजी नहीं जा सकी"
+
+msgid "The hotspot country could not be set"
+msgstr "हॉटस्पॉट का देश सेट नहीं किया जा सका"
 
 msgid "The hotspot setting is saved, but the wireless reload failed"
 msgstr "हॉटस्पॉट सेटिंग सहेज ली गई, पर वायरलेस रीलोड विफल रहा"
@@ -4333,33 +4453,3 @@ msgstr "यह फ़ाइल इंस्टॉल किए गए संस�
 
 msgid "The release source was not changed"
 msgstr "रिलीज़ स्रोत नहीं बदला गया"
-
-msgid "No SIM card"
-msgstr "कोई SIM कार्ड नहीं"
-
-msgid "Roaming now"
-msgstr "अभी रोमिंग में"
-
-msgid "Home network"
-msgstr "होम नेटवर्क"
-
-msgid "The modem channels are busy with other readings; the live signal follows shortly"
-msgstr "मॉडेम चैनल अन्य रीडिंग में व्यस्त हैं; लाइव सिग्नल जल्द आएगा"
-
-msgid "Name on a Linux computer"
-msgstr "Linux कंप्यूटर पर नाम"
-
-msgid "usb0 (the default)"
-msgstr "usb0 (डिफ़ॉल्ट)"
-
-msgid "eth0, as with Android"
-msgstr "eth0, Android की तरह"
-
-msgid "NCM + RNDIS: one cable that works on old and new Windows, macOS and Linux. Newer Windows and Linux show two network adapters. A kernel without RNDIS makes NCM alone."
-msgstr "NCM + RNDIS: एक केबल जो पुराने और नए Windows, macOS और Linux पर काम करती है। नए Windows और Linux दो नेटवर्क एडेप्टर दिखाते हैं। RNDIS के बिना कर्नेल केवल NCM बनाता है।"
-
-msgid "eth0: the computer gets an address from the maker's range, as Android gives it, and Linux names the link eth0 rather than usb0. Windows and macOS are not affected."
-msgstr "eth0: कंप्यूटर को निर्माता की रेंज से पता मिलता है, जैसा Android देता है, और Linux कनेक्शन को usb0 के बजाय eth0 नाम देता है। Windows और macOS पर असर नहीं पड़ता।"
-
-msgid "Invalid USB network name"
-msgstr "अमान्य USB नेटवर्क नाम"
